@@ -5,7 +5,7 @@ const { randomUUID } = require('crypto');
 const app = express();
 app.use(express.urlencoded({ extended: false, limit: '1mb' }));
 
-const PORT = process.env.PORT || 3000;
+const PORT =  3000;
 const API_KEY = process.env.API_KEY;
 const BASE_URL = (process.env.BASE_URL || `http://localhost:${PORT}`).replace(/\/$/, '');
 const IMAGE_STORE = new Map();

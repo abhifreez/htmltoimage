@@ -1,7 +1,7 @@
 services:
   app:
     build: .
-    ports: ["3000:3000"]
+    ports: ["3040:3000"]
     environment:
       - API_KEY=${API_KEY:-1234567}
-      - BASE_URL=${BASE_URL:-http://localhost:3000}
+      - BASE_URL=${BASE_URL:-http://localhost:3040}
